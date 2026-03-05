@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Trimestreo</title>
+</head>
+
+<body>
+    <div >
+        <section id="styleRegister">
+            <div id="contGeneralUser">
+                <div id="contSectionInicio">
+                    <h1>TRIMESTREO</h1>
+                </div>
+
+                <div id="contSecitonB">
+                    <section id="contSectionInicio">
+                        <img src="./recursos/architecture_building_home_house_property_icon_123288.png"
+                            style="width: 80px; height: 80px;">
+                        <input type="text" placeholder="IGLESIA" id="IglesiaNombre">
+                        <input type="password" placeholder="PASSWORD" id="IglesiaPassword">
+                        <input type="text" placeholder="DISTRITO" id="IglesiaDistrito" hidden>
+                        <button id="btnInicioSeccion">Iniciar</button>
+                        <button id="A" hidden>Registrar</button>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    <div id="section-utilidad">
+        <ol id="Menu">
+            <li id="subMenuTajerUsuario"><img src="./recursos/homecircularbuttonwithhouseoutlineshape_104751.png"
+                    style="width: 50px; height: 50px; margin-right:10px ;" alt=""> IGLESIA ADVENTISTA:
+                <strong>FILADELFIA</strong>
+            </li>
+            <li id="movSalida"> <img src="./recursos/closed_door_icon_194984.png"
+                    style="width: 50px; height: 50px; margin-right:10px ;" alt=""> </li>
+        </ol>
+        <section id="contenedorGeneralUtilidades">
+            <a id="btnEstructura" class="contenedorOpciones">
+                <p>ESTRUCTURA <br> CARGOS</p>
+                <img id="imgUtlidades" src="./recursos/organigrama.png" style="width: 100px; height: 100px;" alt="">
+
+            </a>
+            <a id="btnMiembrosRegist" class="contenedorOpciones">
+                <p>MIEMBROS <br> REGISTRADOS</p>
+                <img id="imgUtlidades" src="./recursos/cuenta.png" style="width: 100px; height: 100px;" alt="">
+
+            </a>
+            <a id="btnPlanificacion" class="contenedorOpciones">
+                <p>PLANIFICACION <br>TRIMESTRAL </p>
+                <img id="imgUtlidades" src="./recursos/planificacion.png" style="width: 100px; height: 100px;" alt="">
+            </a>
+        </section>
+    </div>
+
+    <div>
+
+        <div id="section-Miembros">
+            <div id="sectionBtn">
+                <img src="./recursos/lines_menu_burger_icon_123889.png" id="BntSalidaSeccion1"
+                    style="width: 50px; height: 50px;" alt="">
+            </div>
+
+            <div id="sectionMiembros">
+
+                <div id="registro-NuevosMiembros">
+                    <h1>REGISTROS</h1>
+
+                    <input type="text" id="inputNombre" placeholder="Nombre">
+
+
+                    <input list="roles-organizacion" id="inputCargo" placeholder="Cargo">
+                    <datalist id="roles-organizacion">
+                        <option value="PASTOR">
+                        <option value="PRIMER ANCIANO">
+                        <option value="ANCIANO">
+                        <option value="SECRETARIO">
+                        <option value="TESORERO">
+                        <option value="DIR DE DIACONOS">
+                        <option value="DIR DE DIACONISAS">
+                        <option value="DIR ESCUELA SABATICA">
+                        <option value="DIR MINISTERIOS PERSONALES">
+                        <option value="DIR JA">
+                        <option value="DIR CONQUISTADORES">
+                        <option value="DIR AVENTUREROS">
+                        <option value="DIR COMUNICACIONES">
+                        <option value="DIR MAYORDOMIA">
+                        <option value="DIR SALUD">
+                        <option value="MINISTERIO DEL NIÑO">
+                        <option value="MINISTERIO DE LA MUJER">
+                        <option value="DIR MUSICA">
+                        <option value="DIR LIBERTAD RELIGIOSA">
+                        <option value="DIR PUBLICACIONES">
+                    </datalist>
+                    <button id="btnRegistrar">Registrar</button>
+                </div>
+
+                <div id="ListadoMiembrosRegistrados">
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <section id="Registros-Movimientos">
+            <div id="sectionBtn-Salida">
+                <img id="BntSalidaSeccion" src="./recursos/lines_menu_burger_icon_123889.png"
+                    style="width: 45px; height: 45px;" alt="">
+            </div>
+            <div id="cambios_listados">
+
+
+            </div>
+
+            <div id="listasOrdenadas">
+
+            </div>
+            <div id="barraBtnInferior">
+                <a id="listadoCompleto"><img src="./recursos/flecha-correcta.png" style="width: 45px;height: 45px;"></a>
+            </div>
+        </section>
+
+    </div>
+
+    <div id="contGeneralPlantillaPlanificacion" >
+        <div id="sectionBtn-Salida">
+            <img id="BntSalidaSeccion" src="./recursos/lines_menu_burger_icon_123889.png"
+                style="width: 45px; height: 45px;" alt="">
+        </div>
+        <div id="contPlantillaGeneral">
+            <section id="OpcionesCont">
+                <div id="contModificadores">
+                    <h1>COLOR SELECTOR</h1>
+                    <div id="colorSelector" >
+
+                    </div>
+                </div>
+             
+                <div id="contModificadores">
+                    <h1>IMAGENES SELECTOR</h1>
+                    <div id="imgSelector" >
+    
+                    </div>
+
+                </div>
+
+            </section>
+            <section id="contGeneralPlanificacion">
+                <div id="plantilla">
+                    <section id="bannerLateral" style="background-color: #000080;">
+                        <div id="BannerDia">
+                            <p>V</p>
+                            <p>I</p>
+                            <p>E</p>
+                            <p>R</p>
+                            <p>N</p>
+                            <p>E</p>
+                            <p>S</p>
+                        </div>
+                        <div id="BannerTrimestre">
+                            <p>Trimestre IV</p>
+                        </div>
+                    </section>
+                    <div id="contGeneralInfo">
+                        <section id="IglesiaTitulo">
+                            <div id="imgIntegracion">
+                                <img src="./recursos/cuenta.png" style="width: 100px;" alt="">
+                            </div>
+                            <div id="TitulosExport">
+                                <p>IGLESIA ADVENTISTA</p>
+                                <p>FILADELFIA</p>
+                            </div>
+                        </section>
+                        <section id="PlafinifiacionTrs">
+                            <div id="contMes">
+                                <section id="contEspeciftMes">
+                                    Enero
+                                </section>
+                                <section id="DiaMes">
+                                    <p>3 - Laura Medina</p>
+                                    <p>10 - Carlos Pérez</p>
+                                    <p>17 - Mariana Torres</p>
+                                    <p>24 - Andrés Gómez</p>
+                                    <p>31 - Sofía Ramírez</p>
+                                </section>
+                            </div>
+                            <div id="contMes">
+                                <section id="contEspeciftMes">
+                                    Febrero
+                                </section>
+                                <section id="DiaMes">
+                                    <p>7 - Valeria Ruiz</p>
+                                    <p>14 - Mateo Herrera</p>
+                                    <p>21 - Camila López</p>
+                                    <p>28 - Daniel Castro</p>
+                                </section>
+                            </div>
+                            <div id="contMes">
+                                <section id="contEspeciftMes">
+                                    Marzo
+                                </section>
+                                <section id="DiaMes">
+                                    <p>7 - Gabriela Díaz</p>
+                                    <p>14 - Juan Morales</p>
+                                    <p>21 - Paula Sánchez</p>
+                                    <p>28 - Sergio Molina</p>
+                                </section>
+                            </div>
+
+                        </section>
+
+                    </div>
+                </div>
+                <div id="contenedor-inferior">
+                    <p>DESCARGAR </p>
+
+                </div>
+            </section>
+        </div>
+        <section id="OrdenList">
+
+        </section>
+    </div>
+    <div id="">
+        <section id="OrganigramaSection">
+            <div id="sectionBtn-SalidaOrganigrama">
+                <img src="./recursos/lines_menu_burger_icon_123889.png" id="BntSalidaSeccion2"
+                    style="width: 50px; height: 50px;" alt="">
+            </div>
+            <section id="organizacion_orden">
+
+            </section>
+        </section>
+
+    </div>
+
+
+
+
+    <script type="module">
+        import Cl_index from "./dist/Cl_index.js";
+
+    </script>
+</body>
+
+</html>

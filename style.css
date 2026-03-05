@@ -1,0 +1,619 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap');
+
+#styleRegister {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+#styleRegister input {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#styleRegister button {
+    padding: 10px 20px;
+    width: 150px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#styleRegister button:hover {
+    background-color: #45a049;
+}
+
+#styleRegister input:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
+
+
+#cambios_listados {
+
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+#opcionesCambio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
+#barraBtnInferior{
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    padding: 10px;
+}
+#listasOrdenadas {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0px 20px 0px 20px;
+    padding-top: 3px;
+    justify-content: center;
+
+
+
+}
+#listadoCompleto{
+    width: 100px;
+    height: 25px;
+   
+}
+
+
+
+
+/*Seccion Inicio de usuario*/
+#styleRegister {
+    background-image: url(./recursos/image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 93.5vh;
+    display: flex;
+
+
+
+}
+
+
+#contGeneralUser {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#contSecitonB {
+    width: 700px;
+}
+
+#contSectionInicio {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    margin: 10px;
+    width: 90%;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#contSectionInicio input,
+button {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+#contSectionInicio h1 {
+   font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 80px;
+    letter-spacing: -3px; /* Juntamos un poco las letras para que la textura fluya mejor */
+    text-transform: uppercase;
+    /* Imagen de fondo */
+    background-image: url(https://i.pinimg.com/736x/dc/4d/d4/dc4dd43601e25b1156d7cb26d8210ff4.jpg);
+    background-size: 200% auto; /* Importante: agrandamos el fondo para poder moverlo */
+    
+    /* Clip de texto */
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* Animación */
+    animation: flowBackground 10s linear infinite;
+    
+    /* Suavizado para pantallas grandes */
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Definición del movimiento */
+@keyframes flowBackground {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* Seccion Utilidades */
+
+#section-utilidad {
+
+    background-image: url(./recursos/image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+
+}
+
+#Menu {
+    margin: 0px;
+    padding: 20px;
+    display: flex;
+
+
+    justify-content: space-between;
+
+}
+
+#Menu li {
+    margin: 0px;
+    padding: px;
+    list-style-type: none;
+    font-size: 20px;
+}
+
+#subMenuTajerUsuario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px, solid black;
+    border-radius: 25px;
+    padding: 1px;
+
+}
+
+#contenedorGeneralUtilidades {
+    display: flex;
+    height: 70vh;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contenedorOpciones {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    margin: 10px;
+    width: 400px;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis
+}
+
+.contenedorOpciones p {
+    font-size: 30px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+
+}
+
+/*Section de Miembros*/
+
+#section-Miembros {
+
+    background-image: url(./recursos/image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+#sectionBtn ,#sectionBtn-Salida ,#sectionBtn-SalidaOrganigrama {
+    display: flex;
+    justify-content: end;
+    padding: 20px;
+}
+
+#sectionMiembros {
+    display: flex;
+
+}
+
+#ListadoMiembrosRegistrados {
+    display: flex;
+    width: 700px;
+    overflow-x: scroll;
+    flex-wrap: wrap;
+    height: 70vh;
+    flex-direction: column;
+    justify-content: space-between;
+    scrollbar-width:none;
+
+}
+
+
+#registro-NuevosMiembros {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    height: 70vh;
+    margin: 20px;
+    background-color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 20px;
+}
+
+#registro-NuevosMiembros input {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#registro-NuevosMiembros button {
+    padding: 10px 20px;
+    width: 150px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#miembro {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 20px;
+    background-color: white;
+    width: 300px;
+    ;
+
+}
+
+.miembro-info p {
+    margin: 0px;
+    padding: 0px;
+    font-size: 18px;
+
+    text-align: left;
+    min-width: 100px;
+}
+
+.miembro-info #cargo {
+    font-weight: bold;
+    color: #555;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 10px;
+}
+
+
+#OrganigramaSection ,#Registros-Movimientos, #contGeneralPlantillaPlanificacion{
+     background-image: url(./recursos/image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+}
+#Registros-Movimientos #barraBtnInferior{
+    padding: 20px;
+    display: flex;
+    justify-content: end;
+}
+#organizacion_orden{
+    display: flex;
+    border: 1px, solid black;
+    justify-content: center;
+    
+    width: 100%;
+    overflow-y: auto;
+   
+    
+}
+#organizacion_orden td{
+   margin: 0px;
+   padding: 0px;
+   width: 1-x;
+   height: 10%;
+}
+
+
+
+
+#contListados {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: space-around;
+    min-width: 200px;
+ 
+     border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+}
+#contDia {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    height: 100px;
+    justify-content: space-between;
+    border: 1px solid #ccc;
+
+}
+
+#contDia p, input{
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#contDia input{
+    border: none;
+    font-size: 16px;
+   
+    width: 100%;
+    height: 40%;
+    margin: 0px;
+    padding: 0px;
+}
+
+
+
+#contPlantillaGeneral{
+    display: flex;
+    flex-direction: row;
+}
+
+#OpcionesCont{
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    gap: 20px;
+    padding: 20px;
+}
+#contModificadores{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    margin: 10px;
+    width: 100%;
+    height: 100%;
+   
+}
+#contModificadores h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+     border-radius: 10px 10px 0px 0px;
+}
+#contGeneralPlanificacion{
+   
+    width: 80%;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    
+}
+#plantilla{
+    border: 1px solid black;
+    width: 70%;
+    height: 90%;
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+}
+#bannerLateral{
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    height: 100%;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+   
+
+    justify-content: space-between;
+    align-items: center;
+    
+}
+#contGeneralInfo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+    background-color: #FFFFFF;
+    justify-content: space-between;
+}
+#PlafinifiacionTrs{
+  
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: row;;
+   
+ 
+}
+#contMes{
+   display: flex;
+   flex-direction: column;
+   width: 100%;
+   
+}
+#contEspeciftMes{
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande, 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#DiaMes{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    text-align: left;
+    justify-content: space-around;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#IglesiaTitulo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+#TitulosExport{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+    
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+#contenedor-inferior{
+    display: flex;
+    justify-content: end;
+    padding: 20px;
+    
+}
+#contenedor-inferior p{
+    margin: 10px;
+    background-color: #45a049;
+    padding: 10px;
+    border-radius: 10px;    
+    width: 100px    ;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    color: white;
+}
+
+#colorSelector, #imgSelector{
+display: flex;
+flex: 1 1;
+flex-wrap: wrap;
+justify-content: center;
+max-height: 160px;
+overflow-y: auto;
+}
+
+
+.contGenColor , #conGeneralimg{
+    margin: 12px;
+    width: 50px;
+    height: 50px;
+    border: 1px solid #ccc;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#colorSelector::-webkit-scrollbar, #imgSelector::-webkit-scrollbar {
+    display: none;
+}
+
+
+.contGenColor a{
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    display: block;
+}
+#BannerDia{
+ 
+    width: 100%;
+    height: 90%;
+    text-align: center;
+  font-size: 2.5rem;
+    font-weight: bold;
+
+}
+#BannerTrimestre{
+    font-size: 0.8rem;
+    font-weight: bold;
+}
